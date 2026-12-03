@@ -1,0 +1,39 @@
+
+#include <stdio.h>
+
+int main()
+{
+    int a = 10;
+    short int b = 20;
+    long int c = 30000;
+    unsigned int d = 40;
+    float e = 12.5;
+    double f = 25.6789;
+    char g = 'A';
+
+    printf("Integer = %d\n", a);
+    printf("Short Integer = %hd\n", b);
+    printf("Long Integer = %ld\n", c);
+    printf("Unsigned Integer = %u\n", d);
+    printf("Float = %.2f\n", e);
+    printf("Double = %.4lf\n", f);
+    printf("Character = %c\n", g);
+
+    printf("\n----- SIZE OF DATA TYPES -----\n");
+
+    printf("Size of int = %zu bytes\n", sizeof(a));
+    printf("Size of short int = %zu bytes\n", sizeof(b));
+    printf("Size of long int = %zu bytes\n", sizeof(c));
+    printf("Size of unsigned int = %zu bytes\n", sizeof(d));
+    printf("Size of float = %zu bytes\n", sizeof(e));
+    printf("Size of double = %zu bytes\n", sizeof(f));
+    printf("Size of char = %zu byte\n", sizeof(g));
+
+    printf("\n----- ARITHMETIC OPERATIONS -----\n");
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+    printf("Division = %d\n", a / 2);
+
+    return 0;
+}
